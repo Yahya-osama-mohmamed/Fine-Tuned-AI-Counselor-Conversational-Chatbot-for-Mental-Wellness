@@ -1,0 +1,5 @@
+gradio
+unsloth
+transformers
+torch
+accelerate
